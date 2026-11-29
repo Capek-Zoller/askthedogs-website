@@ -133,5 +133,15 @@ const FRAGEN = [
     "tags": [
       { "key": "verhalten", "label": "Verhalten" }
     ]
+  },
+  {
+    "id": "was-schenke-ich-meinem-hund-zu-weihnachten",
+    "dogKey": "luna",
+    "dogName": "Luna",
+    "title": "Was kann ich meinem Hund zu Weihnachten schenken?",
+    "teaser": "Luna erklärt, worauf es bei einem Hundegeschenk ankommt – und warum ein Geschenk, das täglich benutzt wird, zehn vergessene schlägt.",
+    "tags": [
+      { "key": "alltag", "label": "Alltag" }
+    ]
   }
 ];

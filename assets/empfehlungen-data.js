@@ -783,5 +783,32 @@ const EMPFEHLUNGEN = [
     "suitable": "Für Hunde, die beim Training oder zwischendurch kleine Belohnungen bekommen sollen, auch für kleine Hunde und Welpen. Die Minis sind ein Ergänzungsfuttermittel, füttere sie als Belohnung zwischen den Mahlzeiten und reduziere die tägliche Futtermenge nach Bedarf. Stelle immer frisches Wasser bereit und gib die Snacks nur unter Aufsicht.",
     "link": "https://link.amazon/B0cmiOKIb",
     "pageTitle": "Louis empfiehlt: DOKAS Minis Entenbrust – ASK THE DOGS"
+  },
+  {
+    "id": "feandrea-hundebett", "category": "Wohlbefinden & Komfort",
+    "dogKey": "roqsy",
+    "dogName": "Roqsy",
+    "dogBreed": "Bolonka Zwetna",
+    "quote": "Frauchen sagt: Roqsy, Gassi! Ich sage nichts. Ich schaue nur. Ich hab' mich eingegraben. Draußen ist es kalt. Hier ist Flausch. Ich bleib hier.",
+    "productImg": "assets/feandrea-hundebett.jpg",
+    "productName": "Feandrea Hundebett flauschig, 60 cm",
+    "productSub": "Rundes Plüschbett in Hyazinthgrau, waschbar",
+    "reasons": [
+      "Langer, weicher Plüsch und erhöhte Ränder – ein warmer Rückzugsort",
+      "Bezug und Innenkissen sind waschbar, Polsterung herausnehmbar",
+      "Rutschfeste Unterseite mit Gumminoppen"
+    ],
+    "description": "Das Feandrea Hundebett ist ein rundes Donut-Bett in Hyazinthgrau mit 60 cm Durchmesser. Laut Hersteller hat es 4 cm langen Plüsch, eine weiche PP-Baumwollfüllung und erhöhte Ränder, die Geborgenheit geben. Die Polsterung in der Mitte lässt sich herausnehmen: Über den Reißverschluss an der Unterseite kann der Bezug abgenommen und zusammen mit dem Innenkissen gewaschen werden. Die Unterseite hat Gumminoppen gegen Verrutschen.",
+    "benefits": [
+      "Weicher, langer Plüsch zum Eingraben und Kuscheln",
+      "Erhöhte Ränder als Rückzugsort",
+      "Bezug mit Reißverschluss, Bezug und Innenkissen waschbar",
+      "Polsterung in der Mitte herausnehmbar",
+      "Rutschfeste Unterseite mit Gumminoppen",
+      "Rundes Format mit 60 cm Durchmesser"
+    ],
+    "suitable": "Für kleine Hunde und Katzen, die gern kuschelig und geschützt liegen. Laut Hersteller ist das Bett für Hunde und Katzen bis 11 kg ausgelegt. Miss deinen Hund vorher aus, damit er in der Größe von 60 cm bequem Platz hat. Wenn dein Hund gern kaut, behalte ihn im Blick.",
+    "link": "https://link.amazon/B05TD4qJX",
+    "pageTitle": "Roqsy empfiehlt: Feandrea Hundebett – ASK THE DOGS"
   }
 ];

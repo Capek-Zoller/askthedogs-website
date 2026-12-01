@@ -810,5 +810,32 @@ const EMPFEHLUNGEN = [
     "suitable": "Für kleine Hunde und Katzen, die gern kuschelig und geschützt liegen. Laut Hersteller ist das Bett für Hunde und Katzen bis 11 kg ausgelegt. Miss deinen Hund vorher aus, damit er in der Größe von 60 cm bequem Platz hat. Wenn dein Hund gern kaut, behalte ihn im Blick.",
     "link": "https://link.amazon/B05TD4qJX",
     "pageTitle": "Roqsy empfiehlt: Feandrea Hundebett – ASK THE DOGS"
+  },
+  {
+    "id": "printplanet-adventskalender", "category": "Fressen & Trinken",
+    "dogKey": "louis",
+    "dogName": "Louis",
+    "dogBreed": "Französische Bulldogge",
+    "quote": "Frauchen ist im Dezember-Modus. Sie rennt, sie zählt, sie schreibt Listen! Ich sitze hier und frage mich: Wozu der Stress? Ein Tag, ein Türchen. Und wenn's sein muss – ein Tag, zwei Türchen. Zu spät gibt's nicht. N'est-ce pas?",
+    "productImg": "assets/printplanet-adventskalender.jpg",
+    "productName": "printplanet Hunde-Adventskalender „Mir doch egal“",
+    "productSub": "24 Türchen mit Leckerlis und humorvollem Spruch",
+    "reasons": [
+      "24 verschiedene Überraschungen statt immer dasselbe Leckerli",
+      "Laut Anbieter ohne Konservierungsstoffe, nur hochwertige Zutaten",
+      "Der humorvolle Spruch ist auch für Menschen ein Blickfang"
+    ],
+    "description": "Der printplanet Hunde-Adventskalender im Motiv „Mir doch egal, ob ich ein Hund bin, ich will trotzdem einen Adventskalender“ ist mit Marken-Leckerlis von Animal Lovers gefüllt. Hinter den 24 Türchen warten laut Anbieter verschiedene Überraschungen, ohne Konservierungsstoffe und nur mit hochwertigen Zutaten. Der Kalender misst 32,5 × 22,5 × 2,7 cm.",
+    "benefits": [
+      "24 Türchen mit verschiedenen Leckerli-Überraschungen",
+      "Gefüllt mit Marken-Leckerlis von Animal Lovers",
+      "Laut Anbieter ohne Konservierungsstoffe",
+      "Humorvoller Spruch als Blickfang",
+      "Maße: 32,5 × 22,5 × 2,7 cm",
+      "Weitere Hunderassen-Motive sind bei Amazon über die Suche zu finden"
+    ],
+    "suitable": "Für Hunde, die sich auf ein tägliches Türchen bis Weihnachten freuen sollen. Hinweise zu Zutaten und Fütterung stehen auf der Amazon-Produktseite. Gib die Leckerlis in Maßen und achte darauf, dass sie zu deinem Hund passen, etwa bei Unverträglichkeiten.",
+    "link": "https://link.amazon/B0bq6d8ih",
+    "pageTitle": "Louis empfiehlt: printplanet Hunde-Adventskalender – ASK THE DOGS"
   }
 ];

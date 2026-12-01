@@ -65,3 +65,4 @@ Reihenfolge wie auf der Empfehlungsseite (neueste zuerst).
 - 2026-11-25: Neue Empfehlung hauszauber Enzymreiniger 1 l (Felix) ergänzt, Link `B0g2NzuUX` (geprüft: Tag `askthedogs-web-21`, ASIN B0BZJK7D83, 1 l (1er Pack)).
 - 2026-11-27: Neue Empfehlung DOKAS Minis Entenbrust 9 × 70 g (Louis, Black-Friday-Reel) ergänzt, Link `B0cmiOKIb` (geprüft: Tag `askthedogs-web-21`, ASIN B08H8XFBJQ, Stil Ente, 9 x 70 g).
 - 2026-11-30: Neue Empfehlung Feandrea Hundebett 60 cm (Roqsy) ergänzt, Link `B05TD4qJX` (geprüft: Tag `askthedogs-web-21`, ASIN B087PXTRLW, 60 cm, Hyazinthgrau, PGW038G01).
+- 2026-12-01: Neue Empfehlung printplanet Hunde-Adventskalender „Mir doch egal“ (Louis) ergänzt, Link `B0bq6d8ih` (geprüft: Tag `askthedogs-web-21`, ASIN B076Q88L9H, Motiv Mir doch egal, 2026).

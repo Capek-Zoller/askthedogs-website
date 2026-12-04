@@ -837,5 +837,33 @@ const EMPFEHLUNGEN = [
     "suitable": "Für Hunde, die sich auf ein tägliches Türchen bis Weihnachten freuen sollen. Hinweise zu Zutaten und Fütterung stehen auf der Amazon-Produktseite. Gib die Leckerlis in Maßen und achte darauf, dass sie zu deinem Hund passen, etwa bei Unverträglichkeiten.",
     "link": "https://link.amazon/B0bq6d8ih",
     "pageTitle": "Louis empfiehlt: printplanet Hunde-Adventskalender – ASK THE DOGS"
+  },
+  {
+    "id": "belly-pfotenbalsam",
+    "category": "Pflege & Fell",
+    "dogKey": "frida",
+    "dogName": "Frida",
+    "dogBreed": "Riesenschnauzer, Senior",
+    "quote": "Frauchen cremt sich jeden Abend die Hände ein. Winter eben. Ich dachte: Das ist ein Privileg. Aber jetzt, wo die Wege gestreut werden und ich knietief durch Streusalz wate – bekommen meine Pfoten auch eine Creme. Das ist Gleichberechtigung!",
+    "productImg": "assets/belly-pfotenbalsam.jpg",
+    "productName": "Belly Pfotenbalsam, 50 g",
+    "productSub": "Pfotenschutz gegen Kälte, Eis und Streusalz",
+    "reasons": [
+      "Schützt laut Anbieter die Pfoten vor Kälte, Eis und Streusalz",
+      "Nicht-fettende Formel, zieht schnell ein und hinterlässt keine fettigen Abdrücke",
+      "Handliche 50-g-Flasche, hergestellt in Deutschland"
+    ],
+    "description": "Der Belly Pfotenbalsam mit Arnika und Sheabutter ist für Hunde und Katzen gedacht und kommt in einer 50-g-Pumpflasche. Laut Anbieter legt er einen schützenden Film um die Pfotenballen und schützt vor Trockenheit, Rissen und Reizungen durch Streusalz. Die nicht-fettende Formel zieht schnell ein, ohne fettige Abdrücke im Haus zu hinterlassen. Hergestellt wird er in Deutschland.",
+    "benefits": [
+      "Schutz vor Kälte, Eis und Streusalz",
+      "Pflegt trockene, rissige und gereizte Pfoten",
+      "Nicht-fettende Formel ohne Rückstände",
+      "Mit Arnika und Sheabutter",
+      "Handliche 50-g-Flasche, passt in die Jackentasche",
+      "Hergestellt in Deutschland"
+    ],
+    "suitable": "Für Hunde (und Katzen), deren Pfoten im Winter durch Kälte, Eis und Streusalz beansprucht werden. Laut Anbieter trägst du den Balsam am besten vor dem Spaziergang auf. Schau dir die Pfoten deines Hundes regelmäßig an, und hole dir bei wunden oder stark verletzten Pfoten tierärztlichen Rat.",
+    "link": "https://link.amazon/B08yTrT8d",
+    "pageTitle": "Frida empfiehlt: Belly Pfotenbalsam – ASK THE DOGS"
   }
 ];

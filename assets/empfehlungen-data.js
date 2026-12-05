@@ -4,7 +4,8 @@
 // Pflichtfelder: id, dogKey, dogName, dogBreed, quote, productImg, productName, productSub, reasons (3 Stichpunkte), link
 const EMPFEHLUNGEN = [
   {
-    "id": "fluffino-handtuch", "category": "Pflege & Fell",
+    "id": "fluffino-handtuch",
+    "category": "Pflege & Fell",
     "dogKey": "luna",
     "dogName": "Luna",
     "dogBreed": "Golden Retriever",
@@ -21,7 +22,8 @@ const EMPFEHLUNGEN = [
     "pageTitle": "Luna empfiehlt: Fluffino Hundehandtuch – ASK THE DOGS"
   },
   {
-    "id": "angst-bei-hunden-buch", "category": "Wohlbefinden & Komfort",
+    "id": "angst-bei-hunden-buch",
+    "category": "Wohlbefinden & Komfort",
     "dogKey": "roqsy",
     "dogName": "Roqsy",
     "dogBreed": "Bolonka Zwetna",
@@ -38,7 +40,8 @@ const EMPFEHLUNGEN = [
     "pageTitle": "Roqsy empfiehlt: „Angst bei Hunden“ – ASK THE DOGS"
   },
   {
-    "id": "transportbox", "category": "Unterwegs & Auto",
+    "id": "transportbox",
+    "category": "Unterwegs & Auto",
     "dogKey": "luna",
     "dogName": "Luna",
     "dogBreed": "Golden Retriever",
@@ -55,7 +58,8 @@ const EMPFEHLUNGEN = [
     "pageTitle": "Luna empfiehlt: Hunde-Transportbox – ASK THE DOGS"
   },
   {
-    "id": "hunderampe", "category": "Wohlbefinden & Komfort",
+    "id": "hunderampe",
+    "category": "Wohlbefinden & Komfort",
     "dogKey": "frida",
     "dogName": "Frida",
     "dogBreed": "Riesenschnauzer, Senior",
@@ -72,7 +76,8 @@ const EMPFEHLUNGEN = [
     "pageTitle": "Frida empfiehlt: Auto-Hunderampe – ASK THE DOGS"
   },
   {
-    "id": "brustgeschirr", "category": "Kleidung & Zubehör",
+    "id": "brustgeschirr",
+    "category": "Kleidung & Zubehör",
     "dogKey": "louis",
     "dogName": "Louis",
     "dogBreed": "Französische Bulldogge",
@@ -89,7 +94,8 @@ const EMPFEHLUNGEN = [
     "pageTitle": "Louis empfiehlt: Hunde-Brustgeschirr – ASK THE DOGS"
   },
   {
-    "id": "dorsch-doerrfisch", "category": "Fressen & Trinken",
+    "id": "dorsch-doerrfisch",
+    "category": "Fressen & Trinken",
     "dogKey": "louis",
     "dogName": "Louis",
     "dogBreed": "Französische Bulldogge",
@@ -106,7 +112,8 @@ const EMPFEHLUNGEN = [
     "pageTitle": "Louis empfiehlt: Dorsch-Dörrfisch – ASK THE DOGS"
   },
   {
-    "id": "ohrpflege-fingerpads", "category": "Pflege & Fell",
+    "id": "ohrpflege-fingerpads",
+    "category": "Pflege & Fell",
     "dogKey": "luna",
     "dogName": "Luna",
     "dogBreed": "Golden Retriever",
@@ -123,7 +130,8 @@ const EMPFEHLUNGEN = [
     "pageTitle": "Luna empfiehlt: Ohrpflege-Fingerpads – ASK THE DOGS"
   },
   {
-    "id": "autositz", "category": "Unterwegs & Auto",
+    "id": "autositz",
+    "category": "Unterwegs & Auto",
     "dogKey": "roqsy",
     "dogName": "Roqsy",
     "dogBreed": "Bolonka Zwetna",
@@ -140,7 +148,8 @@ const EMPFEHLUNGEN = [
     "pageTitle": "Roqsy empfiehlt: Hunde-Autositz – ASK THE DOGS"
   },
   {
-    "id": "schnueffelteppich", "category": "Spielen & Training",
+    "id": "schnueffelteppich",
+    "category": "Spielen & Training",
     "dogKey": "felix",
     "dogName": "Felix",
     "dogBreed": "West Highland White Terrier",
@@ -157,7 +166,8 @@ const EMPFEHLUNGEN = [
     "pageTitle": "Felix empfiehlt: Schnüffelteppich – ASK THE DOGS"
   },
   {
-    "id": "furminator", "category": "Pflege & Fell",
+    "id": "furminator",
+    "category": "Pflege & Fell",
     "dogKey": "luna",
     "dogName": "Luna",
     "dogBreed": "Golden Retriever",
@@ -174,7 +184,8 @@ const EMPFEHLUNGEN = [
     "pageTitle": "Luna empfiehlt: FURminator deShedding-Tool – ASK THE DOGS"
   },
   {
-    "id": "tierhaarentferner", "category": "Pflege & Fell",
+    "id": "tierhaarentferner",
+    "category": "Pflege & Fell",
     "dogKey": "luna",
     "dogName": "Luna",
     "dogBreed": "Golden Retriever",
@@ -191,7 +202,8 @@ const EMPFEHLUNGEN = [
     "pageTitle": "Luna empfiehlt: BluePet Tierhaarentferner – ASK THE DOGS"
   },
   {
-    "id": "pfotentrimmer", "category": "Pflege & Fell",
+    "id": "pfotentrimmer",
+    "category": "Pflege & Fell",
     "dogKey": "frida",
     "dogName": "Frida",
     "dogBreed": "Riesenschnauzer, Senior",
@@ -208,7 +220,8 @@ const EMPFEHLUNGEN = [
     "pageTitle": "Frida empfiehlt: oneisall Pfotentrimmer – ASK THE DOGS"
   },
   {
-    "id": "hundeschermaschine", "category": "Pflege & Fell",
+    "id": "hundeschermaschine",
+    "category": "Pflege & Fell",
     "dogKey": "roqsy",
     "dogName": "Roqsy",
     "dogBreed": "Bolonka Zwetna",
@@ -225,7 +238,8 @@ const EMPFEHLUNGEN = [
     "pageTitle": "Roqsy empfiehlt: oneisall Hundeschermaschine – ASK THE DOGS"
   },
   {
-    "id": "anti-schling-napf", "category": "Fressen & Trinken",
+    "id": "anti-schling-napf",
+    "category": "Fressen & Trinken",
     "dogKey": "louis",
     "dogName": "Louis",
     "dogBreed": "Französische Bulldogge",
@@ -242,7 +256,8 @@ const EMPFEHLUNGEN = [
     "pageTitle": "Louis empfiehlt: OHMO Anti-Schling-Napf – ASK THE DOGS"
   },
   {
-    "id": "augenpflege-pads", "category": "Pflege & Fell",
+    "id": "augenpflege-pads",
+    "category": "Pflege & Fell",
     "dogKey": "felix",
     "dogName": "Felix",
     "dogBreed": "West Highland White Terrier",
@@ -259,7 +274,8 @@ const EMPFEHLUNGEN = [
     "pageTitle": "Felix empfiehlt: Canosept Augenpflege-Pads – ASK THE DOGS"
   },
   {
-    "id": "hundemantel", "category": "Kleidung & Zubehör",
+    "id": "hundemantel",
+    "category": "Kleidung & Zubehör",
     "dogKey": "louis",
     "dogName": "Louis",
     "dogBreed": "Französische Bulldogge",
@@ -276,7 +292,8 @@ const EMPFEHLUNGEN = [
     "pageTitle": "Louis empfiehlt: LUOWAN Hundemantel – ASK THE DOGS"
   },
   {
-    "id": "ortho-bett", "category": "Wohlbefinden & Komfort",
+    "id": "ortho-bett",
+    "category": "Wohlbefinden & Komfort",
     "dogKey": "frida",
     "dogName": "Frida",
     "dogBreed": "Riesenschnauzer, Senior",
@@ -293,7 +310,8 @@ const EMPFEHLUNGEN = [
     "pageTitle": "Frida empfiehlt: Orthopädisches Hundebett – ASK THE DOGS"
   },
   {
-    "id": "natur-shampoo", "category": "Pflege & Fell",
+    "id": "natur-shampoo",
+    "category": "Pflege & Fell",
     "dogKey": "felix",
     "dogName": "Felix",
     "dogBreed": "West Highland White Terrier",
@@ -310,7 +328,8 @@ const EMPFEHLUNGEN = [
     "pageTitle": "Felix empfiehlt: Natur-Hundeshampoo – ASK THE DOGS"
   },
   {
-    "id": "snackball", "category": "Spielen & Training",
+    "id": "snackball",
+    "category": "Spielen & Training",
     "dogKey": "luna",
     "dogName": "Luna",
     "dogBreed": "Golden Retriever",
@@ -327,7 +346,8 @@ const EMPFEHLUNGEN = [
     "pageTitle": "Luna empfiehlt: PawsOnly Snack-Ball – ASK THE DOGS"
   },
   {
-    "id": "maulkorb-baskerville", "category": "Kleidung & Zubehör",
+    "id": "maulkorb-baskerville",
+    "category": "Kleidung & Zubehör",
     "dogKey": "frida",
     "dogName": "Frida",
     "dogBreed": "Riesenschnauzer, Senior",
@@ -342,9 +362,28 @@ const EMPFEHLUNGEN = [
     ],
     "link": "https://link.amazon/B040DgKDM",
     "pageTitle": "Frida empfiehlt: Baskerville Ultra Maulkorb – ASK THE DOGS"
-  },{"id": "kong-senior", "category": "Spielen & Training", "dogKey": "louis", "dogName": "Louis", "dogBreed": "Französische Bulldogge", "quote": "Ich muss es nur durch die Gegend rollen – dann fallen die Leckerlies raus!", "productImg": "assets/kong-senior.jpg", "productName": "KONG Senior Hundespielzeug", "productSub": "Größe M, hüpft unberechenbar, befüllbar mit Leckerlies", "reasons": ["Der unregelmäßige Hüpfer sorgt für Bewegung und Spaß beim Spielen und Apportieren", "Mit Leckerlies und Futter befüllbar – das beschäftigt jeden Feinschmecker", "Weicher Naturkautschuk, sanft zu Zähnen und Zahnfleisch"], "link": "https://link.amazon/B07P2Oae9", "pageTitle": "Louis empfiehlt: KONG Senior Hundespielzeug – ASK THE DOGS"},
+  },
   {
-    "id": "curli-vest-harness-camo", "category": "Kleidung & Zubehör",
+    "id": "kong-senior",
+    "category": "Spielen & Training",
+    "dogKey": "louis",
+    "dogName": "Louis",
+    "dogBreed": "Französische Bulldogge",
+    "quote": "Ich muss es nur durch die Gegend rollen – dann fallen die Leckerlies raus!",
+    "productImg": "assets/kong-senior.jpg",
+    "productName": "KONG Senior Hundespielzeug",
+    "productSub": "Größe M, hüpft unberechenbar, befüllbar mit Leckerlies",
+    "reasons": [
+      "Der unregelmäßige Hüpfer sorgt für Bewegung und Spaß beim Spielen und Apportieren",
+      "Mit Leckerlies und Futter befüllbar – das beschäftigt jeden Feinschmecker",
+      "Weicher Naturkautschuk, sanft zu Zähnen und Zahnfleisch"
+    ],
+    "link": "https://link.amazon/B07P2Oae9",
+    "pageTitle": "Louis empfiehlt: KONG Senior Hundespielzeug – ASK THE DOGS"
+  },
+  {
+    "id": "curli-vest-harness-camo",
+    "category": "Kleidung & Zubehör",
     "dogKey": "roqsy",
     "dogName": "Roqsy",
     "dogBreed": "Bolonka Zwetna",
@@ -361,7 +400,8 @@ const EMPFEHLUNGEN = [
     "pageTitle": "Roqsy empfiehlt: curli Vest Harness Camo – ASK THE DOGS"
   },
   {
-    "id": "koskill-leuchthalsband", "category": "Kleidung & Zubehör",
+    "id": "koskill-leuchthalsband",
+    "category": "Kleidung & Zubehör",
     "dogKey": "frida",
     "dogName": "Frida",
     "dogBreed": "Riesenschnauzer, Senior",
@@ -378,7 +418,8 @@ const EMPFEHLUNGEN = [
     "pageTitle": "Frida empfiehlt: KOSKILL LED Leuchthalsband – ASK THE DOGS"
   },
   {
-    "id": "kofferraumschutz", "category": "Unterwegs & Auto",
+    "id": "kofferraumschutz",
+    "category": "Unterwegs & Auto",
     "dogKey": "luna",
     "dogName": "Luna",
     "dogBreed": "Golden Retriever",
@@ -395,7 +436,8 @@ const EMPFEHLUNGEN = [
     "pageTitle": "Luna empfiehlt: HELDENWERK Kofferraumschutz — ASK THE DOGS"
   },
   {
-    "id": "hundetreppe", "category": "Wohlbefinden & Komfort",
+    "id": "hundetreppe",
+    "category": "Wohlbefinden & Komfort",
     "dogKey": "louis",
     "dogName": "Louis",
     "dogBreed": "Französische Bulldogge",
@@ -412,7 +454,8 @@ const EMPFEHLUNGEN = [
     "pageTitle": "Louis empfiehlt: EHEYCIGA Hundetreppe – ASK THE DOGS"
   },
   {
-    "id": "leckerlibeutel", "category": "Spielen & Training",
+    "id": "leckerlibeutel",
+    "category": "Spielen & Training",
     "dogKey": "felix",
     "dogName": "Felix",
     "dogBreed": "West Highland White Terrier",
@@ -429,7 +472,8 @@ const EMPFEHLUNGEN = [
     "pageTitle": "Felix empfiehlt: funPETic Futterbeutel – ASK THE DOGS"
   },
   {
-    "id": "trinkflasche", "category": "Unterwegs & Auto",
+    "id": "trinkflasche",
+    "category": "Unterwegs & Auto",
     "dogKey": "roqsy",
     "dogName": "Roqsy",
     "dogBreed": "Bolonka Zwetna",
@@ -446,7 +490,8 @@ const EMPFEHLUNGEN = [
     "pageTitle": "Roqsy empfiehlt: Hunde-Trinkflasche 3-in-1 – ASK THE DOGS"
   },
   {
-    "id": "futterdummy", "category": "Spielen & Training",
+    "id": "futterdummy",
+    "category": "Spielen & Training",
     "dogKey": "luna",
     "dogName": "Luna",
     "dogBreed": "Golden Retriever",
@@ -463,7 +508,8 @@ const EMPFEHLUNGEN = [
     "pageTitle": "Luna empfiehlt: GIZZY Futterdummy – ASK THE DOGS"
   },
   {
-    "id": "chuckit-glow", "category": "Spielen & Training",
+    "id": "chuckit-glow",
+    "category": "Spielen & Training",
     "dogKey": "felix",
     "dogName": "Felix",
     "dogBreed": "West Highland White Terrier",
@@ -489,7 +535,8 @@ const EMPFEHLUNGEN = [
     "pageTitle": "Felix empfiehlt: Chuckit! Max Glow Ball – ASK THE DOGS"
   },
   {
-    "id": "zahnpflege-fingerpads", "category": "Pflege & Fell",
+    "id": "zahnpflege-fingerpads",
+    "category": "Pflege & Fell",
     "dogKey": "roqsy",
     "dogName": "Roqsy",
     "dogBreed": "Bolonka Zwetna",
@@ -515,7 +562,8 @@ const EMPFEHLUNGEN = [
     "pageTitle": "Roqsy empfiehlt: Canosept Zahnpflege Finger-Pads – ASK THE DOGS"
   },
   {
-    "id": "napfunterlage-sanozoo", "category": "Fressen & Trinken",
+    "id": "napfunterlage-sanozoo",
+    "category": "Fressen & Trinken",
     "dogKey": "louis",
     "dogName": "Louis",
     "dogBreed": "Französische Bulldogge",
@@ -542,7 +590,8 @@ const EMPFEHLUNGEN = [
     "pageTitle": "Louis empfiehlt: SANOZOO Napfunterlage – ASK THE DOGS"
   },
   {
-    "id": "ivvi-probiotic", "category": "Wohlbefinden & Komfort",
+    "id": "ivvi-probiotic",
+    "category": "Wohlbefinden & Komfort",
     "dogKey": "roqsy",
     "dogName": "Roqsy",
     "dogBreed": "Bolonka Zwetna",
@@ -569,7 +618,8 @@ const EMPFEHLUNGEN = [
     "pageTitle": "Roqsy empfiehlt: ivvi PROBIOTIC – ASK THE DOGS"
   },
   {
-    "id": "kauspielzeug-buygoo", "category": "Spielen & Training",
+    "id": "kauspielzeug-buygoo",
+    "category": "Spielen & Training",
     "dogKey": "felix",
     "dogName": "Felix",
     "dogBreed": "West Highland White Terrier",
@@ -596,7 +646,8 @@ const EMPFEHLUNGEN = [
     "pageTitle": "Felix empfiehlt: BUYGOO Kauspielzeug-Set – ASK THE DOGS"
   },
   {
-    "id": "regenmantel-trixie", "category": "Kleidung & Zubehör",
+    "id": "regenmantel-trixie",
+    "category": "Kleidung & Zubehör",
     "dogKey": "frida",
     "dogName": "Frida",
     "dogBreed": "Riesenschnauzer, Senior",
@@ -623,7 +674,8 @@ const EMPFEHLUNGEN = [
     "pageTitle": "Frida empfiehlt: TRIXIE Hunde-Regenmantel Vimy – ASK THE DOGS"
   },
   {
-    "id": "fellpflegehandschuh-drzoo", "category": "Pflege & Fell",
+    "id": "fellpflegehandschuh-drzoo",
+    "category": "Pflege & Fell",
     "dogKey": "louis",
     "dogName": "Louis",
     "dogBreed": "Französische Bulldogge",
@@ -650,7 +702,8 @@ const EMPFEHLUNGEN = [
     "pageTitle": "Louis empfiehlt: DR Zoo Fellpflegehandschuh – ASK THE DOGS"
   },
   {
-    "id": "hundepullover-hunter", "category": "Kleidung & Zubehör",
+    "id": "hundepullover-hunter",
+    "category": "Kleidung & Zubehör",
     "dogKey": "felix",
     "dogName": "Felix",
     "dogBreed": "West Highland White Terrier",
@@ -677,7 +730,8 @@ const EMPFEHLUNGEN = [
     "pageTitle": "Felix empfiehlt: HUNTER Genf Hundepullover – ASK THE DOGS"
   },
   {
-    "id": "rollleine-flexi", "category": "Unterwegs & Auto",
+    "id": "rollleine-flexi",
+    "category": "Unterwegs & Auto",
     "dogKey": "louis",
     "dogName": "Louis",
     "dogBreed": "Französische Bulldogge",
@@ -704,7 +758,8 @@ const EMPFEHLUNGEN = [
     "pageTitle": "Louis empfiehlt: flexi Classic S Roll-Leine 8 m – ASK THE DOGS"
   },
   {
-    "id": "chuckit-ultra-ball", "category": "Spielen & Training",
+    "id": "chuckit-ultra-ball",
+    "category": "Spielen & Training",
     "dogKey": "luna",
     "dogName": "Luna",
     "dogBreed": "Golden Retriever",
@@ -731,7 +786,8 @@ const EMPFEHLUNGEN = [
     "pageTitle": "Luna empfiehlt: Chuckit! Ultra Ball Medium – ASK THE DOGS"
   },
   {
-    "id": "enzymreiniger-hauszauber", "category": "Wohlbefinden & Komfort",
+    "id": "enzymreiniger-hauszauber",
+    "category": "Wohlbefinden & Komfort",
     "dogKey": "felix",
     "dogName": "Felix",
     "dogBreed": "West Highland White Terrier",
@@ -758,7 +814,8 @@ const EMPFEHLUNGEN = [
     "pageTitle": "Felix empfiehlt: hauszauber Enzymreiniger – ASK THE DOGS"
   },
   {
-    "id": "dokas-minis-entenbrust", "category": "Fressen & Trinken",
+    "id": "dokas-minis-entenbrust",
+    "category": "Fressen & Trinken",
     "dogKey": "louis",
     "dogName": "Louis",
     "dogBreed": "Französische Bulldogge",
@@ -785,34 +842,8 @@ const EMPFEHLUNGEN = [
     "pageTitle": "Louis empfiehlt: DOKAS Minis Entenbrust – ASK THE DOGS"
   },
   {
-    "id": "feandrea-hundebett", "category": "Wohlbefinden & Komfort",
-    "dogKey": "roqsy",
-    "dogName": "Roqsy",
-    "dogBreed": "Bolonka Zwetna",
-    "quote": "Frauchen sagt: Roqsy, Gassi! Ich sage nichts. Ich schaue nur. Ich hab' mich eingegraben. Draußen ist es kalt. Hier ist Flausch. Ich bleib hier.",
-    "productImg": "assets/feandrea-hundebett.jpg",
-    "productName": "Feandrea Hundebett flauschig, 60 cm",
-    "productSub": "Rundes Plüschbett in Hyazinthgrau, waschbar",
-    "reasons": [
-      "Langer, weicher Plüsch und erhöhte Ränder – ein warmer Rückzugsort",
-      "Bezug und Innenkissen sind waschbar, Polsterung herausnehmbar",
-      "Rutschfeste Unterseite mit Gumminoppen"
-    ],
-    "description": "Das Feandrea Hundebett ist ein rundes Donut-Bett in Hyazinthgrau mit 60 cm Durchmesser. Laut Hersteller hat es 4 cm langen Plüsch, eine weiche PP-Baumwollfüllung und erhöhte Ränder, die Geborgenheit geben. Die Polsterung in der Mitte lässt sich herausnehmen: Über den Reißverschluss an der Unterseite kann der Bezug abgenommen und zusammen mit dem Innenkissen gewaschen werden. Die Unterseite hat Gumminoppen gegen Verrutschen.",
-    "benefits": [
-      "Weicher, langer Plüsch zum Eingraben und Kuscheln",
-      "Erhöhte Ränder als Rückzugsort",
-      "Bezug mit Reißverschluss, Bezug und Innenkissen waschbar",
-      "Polsterung in der Mitte herausnehmbar",
-      "Rutschfeste Unterseite mit Gumminoppen",
-      "Rundes Format mit 60 cm Durchmesser"
-    ],
-    "suitable": "Für kleine Hunde und Katzen, die gern kuschelig und geschützt liegen. Laut Hersteller ist das Bett für Hunde und Katzen bis 11 kg ausgelegt. Miss deinen Hund vorher aus, damit er in der Größe von 60 cm bequem Platz hat. Wenn dein Hund gern kaut, behalte ihn im Blick.",
-    "link": "https://link.amazon/B05TD4qJX",
-    "pageTitle": "Roqsy empfiehlt: Feandrea Hundebett – ASK THE DOGS"
-  },
-  {
-    "id": "printplanet-adventskalender", "category": "Fressen & Trinken",
+    "id": "printplanet-adventskalender",
+    "category": "Fressen & Trinken",
     "dogKey": "louis",
     "dogName": "Louis",
     "dogBreed": "Französische Bulldogge",
@@ -865,5 +896,33 @@ const EMPFEHLUNGEN = [
     "suitable": "Für Hunde (und Katzen), deren Pfoten im Winter durch Kälte, Eis und Streusalz beansprucht werden. Laut Anbieter trägst du den Balsam am besten vor dem Spaziergang auf. Schau dir die Pfoten deines Hundes regelmäßig an, und hole dir bei wunden oder stark verletzten Pfoten tierärztlichen Rat.",
     "link": "https://link.amazon/B08yTrT8d",
     "pageTitle": "Frida empfiehlt: Belly Pfotenbalsam – ASK THE DOGS"
+  },
+  {
+    "id": "feandrea-hundebett",
+    "category": "Wohlbefinden & Komfort",
+    "dogKey": "roqsy",
+    "dogName": "Roqsy",
+    "dogBreed": "Bolonka Zwetna",
+    "quote": "Frauchen sagt: Roqsy, Gassi! Ich sage nichts. Ich schaue nur. Ich hab' mich eingegraben. Draußen ist es kalt. Hier ist Flausch. Ich bleib hier.",
+    "productImg": "assets/feandrea-hundebett.jpg",
+    "productName": "Feandrea Hundebett flauschig, 60 cm",
+    "productSub": "Rundes Plüschbett in Hyazinthgrau, waschbar",
+    "reasons": [
+      "Langer, weicher Plüsch und erhöhte Ränder – ein warmer Rückzugsort",
+      "Bezug und Innenkissen sind waschbar, Polsterung herausnehmbar",
+      "Rutschfeste Unterseite mit Gumminoppen"
+    ],
+    "description": "Das Feandrea Hundebett ist ein rundes Donut-Bett in Hyazinthgrau mit 60 cm Durchmesser. Laut Hersteller hat es 4 cm langen Plüsch, eine weiche PP-Baumwollfüllung und erhöhte Ränder, die Geborgenheit geben. Die Polsterung in der Mitte lässt sich herausnehmen: Über den Reißverschluss an der Unterseite kann der Bezug abgenommen und zusammen mit dem Innenkissen gewaschen werden. Die Unterseite hat Gumminoppen gegen Verrutschen.",
+    "benefits": [
+      "Weicher, langer Plüsch zum Eingraben und Kuscheln",
+      "Erhöhte Ränder als Rückzugsort",
+      "Bezug mit Reißverschluss, Bezug und Innenkissen waschbar",
+      "Polsterung in der Mitte herausnehmbar",
+      "Rutschfeste Unterseite mit Gumminoppen",
+      "Rundes Format mit 60 cm Durchmesser"
+    ],
+    "suitable": "Für kleine Hunde und Katzen, die gern kuschelig und geschützt liegen. Laut Hersteller ist das Bett für Hunde und Katzen bis 11 kg ausgelegt. Miss deinen Hund vorher aus, damit er in der Größe von 60 cm bequem Platz hat. Wenn dein Hund gern kaut, behalte ihn im Blick.",
+    "link": "https://link.amazon/B05TD4qJX",
+    "pageTitle": "Roqsy empfiehlt: Feandrea Hundebett – ASK THE DOGS"
   }
 ];

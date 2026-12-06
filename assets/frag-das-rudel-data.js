@@ -143,5 +143,15 @@ const FRAGEN = [
     "tags": [
       { "key": "alltag", "label": "Alltag" }
     ]
+  },
+  {
+    "id": "wie-kalt-ist-zu-kalt-fuer-meinen-hund",
+    "dogKey": "felix",
+    "dogName": "Felix",
+    "title": "Ab wie viel Minusgraden ist es für meinen Hund draußen zu kalt?",
+    "teaser": "Felix erklärt, warum es keine feste Gradzahl gibt – und woran du erkennst, dass deinem Hund kalt ist.",
+    "tags": [
+      { "key": "alltag", "label": "Alltag" }
+    ]
   }
 ];

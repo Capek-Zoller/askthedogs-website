@@ -67,3 +67,4 @@ Reihenfolge wie auf der Empfehlungsseite (neueste zuerst).
 - 2026-11-30: Neue Empfehlung Feandrea Hundebett 60 cm (Roqsy) ergänzt, Link `B05TD4qJX` (geprüft: Tag `askthedogs-web-21`, ASIN B087PXTRLW, 60 cm, Hyazinthgrau, PGW038G01).
 - 2026-12-01: Neue Empfehlung printplanet Hunde-Adventskalender „Mir doch egal“ (Louis) ergänzt, Link `B0bq6d8ih` (geprüft: Tag `askthedogs-web-21`, ASIN B076Q88L9H, Motiv Mir doch egal, 2026).
 - 2026-12-04: Neue Empfehlung Belly Pfotenbalsam 50 g (Frida) ergänzt, Link `B08yTrT8d` (geprüft: Tag `askthedogs-web-21`, ASIN B08W5D6RYR, 50 g, Winter-Schutz).
+- 2026-12-07: Neupost Empfehlung DOKAS Minis Entenbrust 9 × 70 g (Louis, ohne BFW-Hinweis): Link auf `B00Oc0pIM` getauscht und Empfehlung an die Spitze gesetzt (Tag `askthedogs-web-21` von Grit bestätigt, nicht von Claude geprüft; Produktseite laut Screenshot Dokas Minis Entenbrust 9x70g; alter Link `B0cmiOKIb` vom 27.11.; `B04FiqORo` und `B03BM4fUy` verworfen).

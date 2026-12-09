@@ -924,5 +924,33 @@ const EMPFEHLUNGEN = [
     "suitable": "Für Hunde, die beim Training oder zwischendurch kleine Belohnungen bekommen sollen, auch für kleine Hunde und Welpen. Die Minis sind ein Ergänzungsfuttermittel, füttere sie als Belohnung zwischen den Mahlzeiten und reduziere die tägliche Futtermenge nach Bedarf. Stelle immer frisches Wasser bereit und gib die Snacks nur unter Aufsicht.",
     "link": "https://link.amazon/B00Oc0pIM",
     "pageTitle": "Louis empfiehlt: DOKAS Minis Entenbrust – ASK THE DOGS"
+  },
+  {
+    "id": "reavet-pflegetuecher",
+    "category": "Pflege & Fell",
+    "dogKey": "roqsy",
+    "dogName": "Roqsy",
+    "dogBreed": "Bolonka Zwetna",
+    "quote": "Wenn wir im Winter heimkommen, gibt es immer einen Pfotenwisch – mit Feuchttüchern, wenn's draußen trocken ist. Wenn's salznass ist, bekommen meine Pfoten ein lauwarmes Bad.",
+    "productImg": "assets/reavet-pflegetuecher.jpg",
+    "productName": "ReaVET Premium Pflegetücher, 100 Stück",
+    "productSub": "Extra große, parfümfreie Feuchttücher mit Aloe Vera",
+    "reasons": [
+      "Extra groß (20 × 26 cm) – ein Tuch reicht für mehrere Pfoten",
+      "Laut Anbieter weich, reißfest und parfümfrei",
+      "100 Stück im Spenderbeutel zum Wiederverschließen"
+    ],
+    "description": "Die ReaVET Premium Pflegetücher sind extra große Feuchttücher für Hunde und kommen im 100er-Pack. Laut Anbieter sind sie mit natürlicher Aloe Vera ausgestattet, parfümfrei, reißfest und weich. Mit einem Format von 20 × 26 cm eignen sie sich für den schnellen Pfotenwisch nach dem Spaziergang oder zwischendurch für Fell und Körper.",
+    "benefits": [
+      "100 Tücher pro Packung",
+      "Extra groß, 20 × 26 cm",
+      "Mit natürlicher Aloe Vera",
+      "Parfümfrei",
+      "Reißfest und weich",
+      "Praktisch für den Pfotenwisch nach dem Gassi"
+    ],
+    "suitable": "Für Hunde, deren Pfoten nach dem Spaziergang schnell gesäubert werden sollen, etwa wenn es draußen nass oder schmutzig ist. Bei salznassen Wegen im Winter ist ein lauwarmes Pfotenbad gründlicher. Wenn die Haut deines Hundes gereizt oder verletzt ist, lass dich tierärztlich beraten.",
+    "link": "https://link.amazon/B0hlKSGxJ",
+    "pageTitle": "Roqsy empfiehlt: ReaVET Premium Pflegetücher – ASK THE DOGS"
   }
 ];

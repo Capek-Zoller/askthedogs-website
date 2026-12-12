@@ -952,5 +952,33 @@ const EMPFEHLUNGEN = [
     "suitable": "Für Hunde, deren Pfoten nach dem Spaziergang schnell gesäubert werden sollen, etwa wenn es draußen nass oder schmutzig ist. Bei salznassen Wegen im Winter ist ein lauwarmes Pfotenbad gründlicher. Wenn die Haut deines Hundes gereizt oder verletzt ist, lass dich tierärztlich beraten.",
     "link": "https://link.amazon/B0hlKSGxJ",
     "pageTitle": "Roqsy empfiehlt: ReaVET Premium Pflegetücher – ASK THE DOGS"
+  },
+  {
+    "id": "osdue-schnueffelteppich-39",
+    "category": "Spielen & Training",
+    "dogKey": "felix",
+    "dogName": "Felix",
+    "dogBreed": "West Highland White Terrier",
+    "quote": "Juhuuu! Ich darf offiziell schnüffeln! Draußen heißt es immer: Felix, mach weiter! Felix, komm schon! Und bei DEM Wetter macht es auch KEINEN Spaß! Aber hier? Frauchen versteckt Leckerlis im Schnüffelteppich, und ich darf sie suchen! Mit Erlaubnis. Und ohne Eile. Das macht Spaß! Hihi.",
+    "productImg": "assets/osdue-schnueffelteppich-39.jpg",
+    "productName": "OSDUE Schnüffelteppich, 39 × 39 cm",
+    "productSub": "Zum Verstecken von Leckerlis, Trainingsmatte für alle Hunderassen",
+    "reasons": [
+      "Leckerlis lassen sich in Blüten und Falten verstecken – zum Suchen und Schnüffeln",
+      "Beschäftigung für drinnen, auch bei schlechtem Wetter",
+      "Mit 39 × 39 cm handlich und für alle Hunderassen gedacht"
+    ],
+    "description": "Der OSDUE Schnüffelteppich ist eine interaktive Matte zum Verstecken von Leckerlis, gedacht als Beschäftigung und Trainingsmatte, auch für Welpen. Er misst 39 × 39 cm und ist laut Anbieter für alle Hunderassen geeignet. Die Leckerlis werden zwischen den Stoffblüten und Falten versteckt, dein Hund sucht sie mit der Nase, ganz in seinem Tempo.",
+    "benefits": [
+      "Interaktives Hundespielzeug zum Verstecken von Leckerlis",
+      "Trainingsmatte, auch für Welpen",
+      "Für alle Hunderassen geeignet (laut Anbieter)",
+      "Größe 39 × 39 cm",
+      "Fordert die Nase und beschäftigt drinnen",
+      "Bunte Stoffblüten und Falten als Verstecke"
+    ],
+    "suitable": "Für Hunde, die gern suchen und schnüffeln, auch an Regentagen oder wenn ein Spaziergang ausfällt. Beginne mit leicht erreichbaren Leckerlis und mache es nach und nach schwerer. Lass deinen Hund nur unter Aufsicht schnüffeln und achte darauf, dass er den Stoff nicht zerkaut oder frisst.",
+    "link": "https://link.amazon/B017QKf8S",
+    "pageTitle": "Felix empfiehlt: OSDUE Schnüffelteppich 39 × 39 cm – ASK THE DOGS"
   }
 ];

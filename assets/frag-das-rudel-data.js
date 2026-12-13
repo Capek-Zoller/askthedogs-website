@@ -153,5 +153,15 @@ const FRAGEN = [
     "tags": [
       { "key": "alltag", "label": "Alltag" }
     ]
+  },
+  {
+    "id": "was-tun-bei-silvester-angst",
+    "dogKey": "roqsy",
+    "dogName": "Roqsy",
+    "title": "Was kann ich tun, wenn mein Hund zu Silvester panisch vor Angst ist?",
+    "teaser": "Roqsy erklärt, wie du deinem Hund den Silvesterabend erleichterst – mit Rückzugsplatz, Ruhe und einem rechtzeitigen Besuch beim Tierarzt.",
+    "tags": [
+      { "key": "angst", "label": "Angst & Stress" }
+    ]
   }
 ];

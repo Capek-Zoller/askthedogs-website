@@ -72,6 +72,10 @@
     <p id="product-desc" class="product-desc" style="display:none;"></p>
     <h2 class="sec-h" id="benefits-h">Vorteile</h2>
     <ul id="reasons" class="reasons"></ul>
+    <div id="recipe-box" style="display:none;">
+      <h2 class="sec-h">Passendes Rezept</h2>
+      <p class="product-desc"><a id="recipe-link" href="#"></a></p>
+    </div>
     <div id="suitable-box" style="display:none;">
       <h2 class="sec-h">Für wen geeignet?</h2>
       <p id="suitable" class="product-desc"></p>
@@ -119,6 +123,7 @@
     document.getElementById('product-sub').textContent = entry.productSub;
     const ul = document.getElementById('reasons');
     if (entry.description) { const pd = document.getElementById('product-desc'); pd.textContent = entry.description; pd.style.display = ''; }
+    if (entry.recipe) { const rl = document.getElementById('recipe-link'); rl.href = '../' + entry.recipe.url; rl.textContent = entry.recipe.label + ' →'; document.getElementById('recipe-box').style.display = ''; }
     if (entry.suitable) { document.getElementById('suitable').textContent = entry.suitable; document.getElementById('suitable-box').style.display = ''; }
     (entry.benefits || entry.reasons).forEach(r => {
       const li = document.createElement('li');

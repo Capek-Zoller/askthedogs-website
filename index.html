@@ -42,6 +42,7 @@
         <div class="fc-actions">
           <a class="cta" id="fc-amazon" href="#" target="_blank" rel="noopener sponsored">Auf Amazon ansehen</a>
           <a class="btn-outline" id="fc-more" href="empfehlungen/index.html">Mehr dazu</a>
+          <a class="btn-outline" id="fc-recipe" href="#" style="display:none;">Zum Rezept</a>
         </div>
         <p class="fc-note">Affiliate-Link – kostet dich nichts extra, wir erhalten dafür eine kleine Provision.</p>
       </div>
@@ -200,6 +201,7 @@
     document.getElementById('fc-quote').textContent = '„' + newest.quote + '“';
     document.getElementById('fc-amazon').href = newest.link;
     document.getElementById('fc-more').href = detail;
+    if (newest.recipe) { const fr = document.getElementById('fc-recipe'); fr.href = newest.recipe.url; fr.style.display = ''; }
     document.title = 'ASK THE DOGS – Ein Rudel. Fünf Hunde. Fünf Meinungen.';
   }
 </script>

@@ -980,5 +980,33 @@ const EMPFEHLUNGEN = [
     "suitable": "Für Hunde, die gern suchen und schnüffeln, auch an Regentagen oder wenn ein Spaziergang ausfällt. Beginne mit leicht erreichbaren Leckerlis und mache es nach und nach schwerer. Lass deinen Hund nur unter Aufsicht schnüffeln und achte darauf, dass er den Stoff nicht zerkaut oder frisst.",
     "link": "https://link.amazon/B017QKf8S",
     "pageTitle": "Felix empfiehlt: OSDUE Schnüffelteppich 39 × 39 cm – ASK THE DOGS"
+  },
+  {
+    "id": "keewah-ausstecher-set",
+    "category": "Fressen & Trinken",
+    "dogKey": "luna",
+    "dogName": "Luna",
+    "dogBreed": "Golden Retriever",
+    "quote": "Frauchen backt schon seit Tagen Weihnachtskekse. Aber heute bin ich dran! Heute backt sie Hundekekse! Mit Knochen, mit Pfoten und mit einem Hund, der aussieht wie ich. Fast. Die Weihnachtskekse sind nur für Menschen, mit Zucker und Schokolade. Meine sind nur für mich – mit Leberwurst – Mmmm. Backst auch du Hundekekse? Mit diesen Ausstechern wird es ein Fest! Die kann ich wirklich empfehlen!",
+    "productImg": "assets/keewah-ausstecher-set.jpg",
+    "productName": "Keewah Ausstecher-Set für Hundekekse, 3 Stück",
+    "productSub": "Rostfreier Stahl, Formen Hund, Pfote und Knochen, spülmaschinengeeignet",
+    "reasons": [
+      "Drei Formen – Hund, Pfote und Knochen – für abwechslungsreiche Hundekekse",
+      "Rostfreier Stahl mit scharfen Kanten für saubere Ränder",
+      "Spülmaschinengeeignet und damit schnell wieder sauber"
+    ],
+    "description": "Das Keewah Ausstecher-Set besteht aus drei Formen aus rostfreiem Stahl: ein Hund, eine Pfote und ein Knochen. Damit lassen sich selbstgebackene Hundekekse ausstechen, zum Beispiel in der Weihnachtszeit. Laut Anbieter sind die Formen aus lebensmittelechtem Material und spülmaschinengeeignet.",
+    "benefits": [
+      "3-teiliges Set aus rostfreiem Stahl",
+      "Formen: Hund, Pfote und Knochen",
+      "Scharfe Kanten für saubere Hundekekse",
+      "Spülmaschinengeeignet",
+      "Auch als Motto für eine Hunde-Party oder Geschenk-Kekse gedacht",
+      "Schöne Idee für gemeinsames Backen in der Adventszeit"
+    ],
+    "suitable": "Für alle, die Hundekekse selbst backen möchten. Verwende dafür ein hundegeeignetes Rezept ohne Zucker und ohne Schokolade, denn Schokolade ist für Hunde giftig. Menschenkekse sind nichts für Hunde. Beim Backen die Formen und heiße Bleche außer Reichweite deines Hundes halten.",
+    "link": "https://link.amazon/B03LYHhhi",
+    "pageTitle": "Luna empfiehlt: Keewah Ausstecher-Set für Hundekekse – ASK THE DOGS"
   }
 ];

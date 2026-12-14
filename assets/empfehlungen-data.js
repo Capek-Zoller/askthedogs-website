@@ -1007,6 +1007,7 @@ const EMPFEHLUNGEN = [
     ],
     "suitable": "Für alle, die Hundekekse selbst backen möchten. Verwende dafür ein hundegeeignetes Rezept ohne Zucker und ohne Schokolade, denn Schokolade ist für Hunde giftig. Menschenkekse sind nichts für Hunde. Beim Backen die Formen und heiße Bleche außer Reichweite deines Hundes halten.",
     "link": "https://link.amazon/B03LYHhhi",
+    "recipe": { "url": "rezepte/hundekekse-mit-leberwurst.html", "label": "Rezeptidee: Hundekekse mit Leberwurst" },
     "pageTitle": "Luna empfiehlt: Keewah Ausstecher-Set für Hundekekse – ASK THE DOGS"
   }
 ];

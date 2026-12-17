@@ -1009,5 +1009,33 @@ const EMPFEHLUNGEN = [
     "link": "https://link.amazon/B03LYHhhi",
     "recipe": { "url": "rezepte/hundekekse-mit-leberwurst.html", "label": "Rezeptidee: Hundekekse mit Leberwurst" },
     "pageTitle": "Luna empfiehlt: Keewah Ausstecher-Set für Hundekekse – ASK THE DOGS"
+  },
+  {
+    "id": "nobleza-hundehandtuch",
+    "category": "Pflege & Fell",
+    "dogKey": "roqsy",
+    "dogName": "Roqsy",
+    "dogBreed": "Bolonka Zwetna",
+    "quote": "Ein Skandal! Ich darf mich nicht mehr schütteln! Sagt Frauchen. Und jetzt? Handtuch! Rubbeln von links, rubbeln von rechts. Ich sitze da und tu' so, als wär' mir das egal. Ist es aber nicht! – Es ist wunderbar. Aber pst! – nicht weitersagen, hihi. Dieses Handtuch ist weich, saugfähig und hat Taschen für Frauchens Hände. Das kann ich wirklich empfehlen!",
+    "productImg": "assets/nobleza-hundehandtuch.jpg",
+    "productName": "Nobleza Hundehandtuch, Mikrofaser, 106 × 66 cm",
+    "productSub": "Weich und saugfähig, mit Taschen für die Hände",
+    "reasons": [
+      "Weiche, saugfähige Mikrofaser zum Abtrocknen nach Regen oder Bad",
+      "Taschen für die Hände machen das Rubbeln bequemer",
+      "Mit 106 × 66 cm groß genug, um auch größere Hunde einzuwickeln"
+    ],
+    "description": "Das Nobleza Hundehandtuch ist ein großes Mikrofaser-Handtuch mit den Maßen 106 × 66 cm. Es ist laut Anbieter weich und saugfähig und hat zwei aufgesetzte Taschen, in die du beim Abtrocknen deine Hände stecken kannst. Der Anbieter nennt es geeignet für jeden Hund und jede Katze.",
+    "benefits": [
+      "Mikrofaser, weich und saugfähig",
+      "Größe 106 × 66 cm",
+      "Zwei Taschen für die Hände beim Abtrocknen",
+      "Für alle Hunde geeignet (laut Anbieter)",
+      "Auch für Katzen gedacht",
+      "Praktisch nach dem Gassi bei Regen oder nach dem Baden"
+    ],
+    "suitable": "Für Hunde, die nach Regen, Pfützen oder dem Baden gründlich abgetrocknet werden sollen. Wickle deinen Hund nach dem Bad zuerst ein und rubble dann sanft in Wuchsrichtung des Fells. Bei langem oder dichtem Fell kann das Fell danach noch feucht sein und sollte weiter getrocknet und gekämmt werden.",
+    "link": "https://link.amazon/B00uIMgWW",
+    "pageTitle": "Roqsy empfiehlt: Nobleza Hundehandtuch 106 × 66 cm – ASK THE DOGS"
   }
 ];

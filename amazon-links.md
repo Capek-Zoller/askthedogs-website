@@ -71,3 +71,4 @@ Reihenfolge wie auf der Empfehlungsseite (neueste zuerst).
 - 2026-12-09: Neue Empfehlung ReaVET Premium Pflegetücher 100 Stück (Roqsy) ergänzt, Link `B0hlKSGxJ` (geprüft: Tag `askthedogs-web-21`, ASIN B09S33ZF6J, 100 Stück).
 - 2026-12-12: Neue Empfehlung OSDUE Schnüffelteppich 39 × 39 cm (Felix) ergänzt, Link `B017QKf8S` (geprüft: Tag `askthedogs-web-21`, ASIN B0DNJYVCG7, 39 x 39 cm; älterer Eintrag `schnueffelteppich` 50 × 50 cm, `B0axyrVjH`, bleibt bestehen).
 - 2026-12-14: Neue Empfehlung Keewah Ausstecher-Set für Hundekekse 3 Stück (Luna) ergänzt, Link `B03LYHhhi` (geprüft: Tag `askthedogs-web-21`, ASIN B07TC8ZDDZ, Hund Ausstecher Set 3 Stück, rostfreier Stahl).
+- 2026-12-17: Neue Empfehlung Nobleza Hundehandtuch Mikrofaser 106 × 66 cm (Roqsy) ergänzt, Link `B00uIMgWW` (geprüft: Tag `askthedogs-web-21`, ASIN B08C9XDWDH, Nobleza 106 × 66 cm).

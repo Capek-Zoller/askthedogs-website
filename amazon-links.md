@@ -72,3 +72,4 @@ Reihenfolge wie auf der Empfehlungsseite (neueste zuerst).
 - 2026-12-12: Neue Empfehlung OSDUE Schnüffelteppich 39 × 39 cm (Felix) ergänzt, Link `B017QKf8S` (geprüft: Tag `askthedogs-web-21`, ASIN B0DNJYVCG7, 39 x 39 cm; älterer Eintrag `schnueffelteppich` 50 × 50 cm, `B0axyrVjH`, bleibt bestehen).
 - 2026-12-14: Neue Empfehlung Keewah Ausstecher-Set für Hundekekse 3 Stück (Luna) ergänzt, Link `B03LYHhhi` (geprüft: Tag `askthedogs-web-21`, ASIN B07TC8ZDDZ, Hund Ausstecher Set 3 Stück, rostfreier Stahl).
 - 2026-12-17: Neue Empfehlung Nobleza Hundehandtuch Mikrofaser 106 × 66 cm (Roqsy) ergänzt, Link `B00uIMgWW` (geprüft: Tag `askthedogs-web-21`, ASIN B08C9XDWDH, Nobleza 106 × 66 cm).
+- 2026-12-19: Neue Empfehlung Weihnachts-Halstuch für Hunde 2er Set, 63 × 44 × 44 cm (Louis) ergänzt, Link `B0a6l1lOv` (nicht von Claude geprüft – Grit: Link nicht testen, einfach hochladen; Tag `askthedogs-web-21` unbestätigt).

@@ -1037,5 +1037,33 @@ const EMPFEHLUNGEN = [
     "suitable": "Für Hunde, die nach Regen, Pfützen oder dem Baden gründlich abgetrocknet werden sollen. Wickle deinen Hund nach dem Bad zuerst ein und rubble dann sanft in Wuchsrichtung des Fells. Bei langem oder dichtem Fell kann das Fell danach noch feucht sein und sollte weiter getrocknet und gekämmt werden.",
     "link": "https://link.amazon/B00uIMgWW",
     "pageTitle": "Roqsy empfiehlt: Nobleza Hundehandtuch 106 × 66 cm – ASK THE DOGS"
+  },
+  {
+    "id": "weihnachts-halstuch-set",
+    "category": "Kleidung & Zubehör",
+    "dogKey": "louis",
+    "dogName": "Louis",
+    "dogBreed": "Französische Bulldogge",
+    "quote": "Frauchen kommt mit einem Halstuch. Mit Weihnachtsmännern drauf! Bon. – Ein Hund von Welt trägt das mit Würde. – Und ehrlich? Es steht mir. – Oui. Trägt dein Hund zu Weihnachten auch ein Halstuch? Dieses Set hat zwei Stück, in verschiedenen Farben. Das kann ich wirklich empfehlen!",
+    "productImg": "assets/weihnachts-halstuch-set.jpg",
+    "productName": "Weihnachts-Halstuch für Hunde, 2er Set",
+    "productSub": "Dreieckstuch 63 × 44 × 44 cm, 2 Designs, für kleine und mittelgroße Hunde",
+    "reasons": [
+      "Zwei Halstücher mit Weihnachtsmotiven in Rot und Grün im Set",
+      "Dreieckstuch mit 63 × 44 × 44 cm für kleine und mittelgroße Hunde",
+      "Schnell umgebunden – für Weihnachtsfotos und Spaziergänge in der Adventszeit"
+    ],
+    "description": "Das Set besteht aus zwei Dreieckstüchern für Hunde mit Weihnachtsmotiven wie Weihnachtsmännern, Socken und Zuckerstangen, ein Tuch in Rot und eines in Grün. Jedes Tuch misst 63 × 44 × 44 cm und ist laut Anbieter für kleine und mittelgroße Hunde gedacht.",
+    "benefits": [
+      "2 Halstücher im Set",
+      "Zwei Designs: Rot und Grün mit Weihnachtsmotiven",
+      "Dreieckstuch, Maße 63 × 44 × 44 cm",
+      "Für kleine und mittelgroße Hunde (laut Anbieter)",
+      "Weihnachtliche Motive wie Weihnachtsmänner und Zuckerstangen",
+      "Passend für Weihnachtsfotos und die Adventszeit"
+    ],
+    "suitable": "Für kleine und mittelgroße Hunde, die zu Weihnachten ein Halstuch tragen dürfen. Binde das Tuch nicht zu eng und lass deinen Hund damit nicht unbeaufsichtigt, damit er es nicht zerkaut oder sich darin verfängt. Mit dem Maß von 63 × 44 × 44 cm sollte es deinem Hund bequem passen, miss vorher am besten den Halsumfang.",
+    "link": "https://link.amazon/B0a6l1lOv",
+    "pageTitle": "Louis empfiehlt: Weihnachts-Halstuch für Hunde, 2er Set – ASK THE DOGS"
   }
 ];

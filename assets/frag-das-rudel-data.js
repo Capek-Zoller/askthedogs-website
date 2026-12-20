@@ -163,6 +163,15 @@ const FRAGEN = [
     "tags": [
       { "key": "angst", "label": "Angst & Stress" }
     ]
+  },
+  {
+    "id": "darf-mein-hund-nuesse-und-mandarinen",
+    "dogKey": "luna",
+    "dogName": "Luna",
+    "title": "Darf mein Hund Nüsse und Mandarinen mitknabbern?",
+    "teaser": "Luna erklärt, wie viel Mandarine für Hunde in Ordnung ist, welche Nüsse tabu sind und welche ein Hund in kleinen Mengen bekommen darf.",
+    "tags": [
+      { "key": "wohlbefinden", "label": "Wohlbefinden" }
+    ]
   }
 ];
-

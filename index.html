@@ -7,6 +7,57 @@
 <meta name="description" content="Fünf Hunde, fünf Meinungen: Felix, Roqsy, Louis, Frida und Luna beantworten eure Fragen und empfehlen, was ihnen wirklich hilft.">
 <link rel="stylesheet" href="assets/site.css">
 <script defer src="https://cloud.umami.is/script.js" data-website-id="b553d659-0930-4536-8bc1-bd85f76ef649"></script>
+<style>
+/* Bereich "Aktuell": nur Überschrift, Text und Links im HTML unten tauschen */
+.aktuell{ max-width:var(--maxw); margin:14px auto 0; padding:0 16px; }
+.aktuell-inner{
+  background:var(--forest-dark);
+  color:var(--white);
+  border-radius:var(--radius-lg);
+  padding:22px 22px 24px;
+  box-shadow:var(--shadow-card);
+  border:3px solid var(--mustard);
+}
+.aktuell .aktuell-tag{
+  display:inline-block;
+  background:var(--mustard);
+  color:var(--ink);
+  font-family:var(--font-body);
+  font-weight:700;
+  font-size:0.74rem;
+  letter-spacing:0.08em;
+  text-transform:uppercase;
+  padding:5px 12px;
+  border-radius:999px;
+  margin-bottom:10px;
+}
+.aktuell h2{
+  font-family:var(--font-display);
+  font-weight:700;
+  font-size:1.55rem;
+  line-height:1.2;
+  margin:0 0 8px;
+  color:var(--white);
+}
+.aktuell p{ margin:0 0 16px; font-size:1.02rem; color:var(--cream); }
+.aktuell-actions{ display:flex; gap:10px; flex-wrap:wrap; }
+.aktuell-actions a{
+  display:inline-block; text-align:center; text-decoration:none;
+  font-family:var(--font-body); font-weight:700; font-size:1rem;
+  padding:13px 20px; border-radius:999px;
+}
+.aktuell-actions .aktuell-primary{ background:var(--mustard); color:var(--ink) !important; }
+.aktuell-actions .aktuell-primary:hover{ background:var(--mustard-soft); }
+.aktuell-actions .aktuell-secondary{ border:2px solid var(--cream); color:var(--white) !important; }
+.aktuell-actions .aktuell-secondary:hover{ background:rgba(255,251,243,0.12); }
+.aktuell-actions a:focus-visible{ outline:3px solid var(--white); outline-offset:3px; }
+@media (max-width:560px){
+  .aktuell-inner{ padding:18px 18px 20px; }
+  .aktuell h2{ font-size:1.35rem; }
+  .aktuell p{ font-size:0.98rem; margin-bottom:14px; }
+  .aktuell-actions a{ flex:1 1 100%; padding:12px 16px; }
+}
+</style>
 </head>
 <body>
 
@@ -19,6 +70,21 @@
     <a class="nav-ig" href="https://instagram.com/askthedogs" target="_blank" rel="noopener">Instagram →</a>
   </div>
 </nav>
+
+<!-- ===== AKTUELL: zum Austauschen nur Überschrift, Text und die zwei Links ändern ===== -->
+<section class="aktuell" aria-labelledby="aktuell-title">
+  <div class="aktuell-inner">
+    <span class="aktuell-tag">Aktuell</span>
+    <h2 id="aktuell-title">Silvester ohne Angst: deine Liste</h2>
+    <p>Was du vor und am 31. Dezember für deinen Hund tun kannst.</p>
+    <div class="aktuell-actions">
+      <a class="aktuell-primary" href="silvester-liste.html">Liste ansehen</a>
+      <a class="aktuell-secondary" href="assets/silvester-liste.pdf" download>Gratis-Liste herunterladen (PDF)</a>
+    </div>
+  </div>
+</section>
+<!-- ===== Ende AKTUELL ===== -->
+
 
 
 <section class="hero-feature" aria-labelledby="hf-hi">
@@ -68,15 +134,6 @@
     <a class="btn-outline" href="empfehlungen/index.html">Empfehlungen ansehen</a>
   </div>
 </header>
-
-<section class="split-teasers single">
-  <div class="teaser">
-    <span class="eyebrow">Zu Silvester</span>
-    <h2>Silvester ohne Angst: deine Liste</h2>
-    <p>Was du vor und am 31. Dezember für deinen Hund tun kannst.</p>
-    <a class="link-arrow" href="silvester-liste.html">Liste ansehen →</a>
-  </div>
-</section>
 
 <section class="split-teasers single">
   <div class="teaser">

@@ -1044,7 +1044,7 @@ const EMPFEHLUNGEN = [
     "dogKey": "louis",
     "dogName": "Louis",
     "dogBreed": "Französische Bulldogge",
-    "quote": "Alors. Ich bin Genießer – und heute habe ich einen Tipp für dich und deinen Hund: Entenbrust – in kleinen Würfeln. Klein genug, dass es viele sind. Und die sind GUT! – Oui! – soooo gut!",
+    "quote": "Gute Vorsätze? Moi? Natürlich! Frauchen sagt: Dieses Jahr gibt es nur ein Leckerli. Ich sage: Bon. Immer nur eins. Und dann noch eins. Oui. Meine Empfehlung: die Entenbrust-Würfel von Dokas. Winzig klein und soooo gut!",
     "productImg": "assets/dokas-minis-entenbrust.jpg",
     "productName": "DOKAS Minis Entenbrust, 9 × 70 g",
     "productSub": "Kleine Belohnungshappen für Training und zwischendurch",

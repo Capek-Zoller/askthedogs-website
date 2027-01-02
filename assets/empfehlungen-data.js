@@ -1063,7 +1063,7 @@ const EMPFEHLUNGEN = [
       "Regelmäßige Qualitätskontrolle durch das SGS Institut Fresenius"
     ],
     "suitable": "Für Hunde, die beim Training oder zwischendurch kleine Belohnungen bekommen sollen, auch für kleine Hunde und Welpen. Die Minis sind ein Ergänzungsfuttermittel, füttere sie als Belohnung zwischen den Mahlzeiten und reduziere die tägliche Futtermenge nach Bedarf. Stelle immer frisches Wasser bereit und gib die Snacks nur unter Aufsicht.",
-    "link": "https://link.amazon/B00Oc0pIM",
+    "link": "https://link.amazon/B00x5FzJn",
     "pageTitle": "Louis empfiehlt: DOKAS Minis Entenbrust – ASK THE DOGS"
   }
 ];
